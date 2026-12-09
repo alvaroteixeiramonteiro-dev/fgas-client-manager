@@ -1,12 +1,13 @@
+import os
 from tkinter import *
 from tkinter import ttk
 
 janela = Tk()
 
 janela.title("Clientes – Gestão de estabelecimentos")
-janela.geometry("500x500")
+janela.geometry("900x500")
 janela.minsize(600, 300)
-janela.iconbitmap("favicon.ico")
+janela.iconbitmap(os.path.join(os.path.dirname(__file__), "favicon.ico"))
 
 colunas = ("nome", "morada", "localidade", "zona")
 cabecalhos = ("Nome", "Morada", "Localidade", "Zona")
